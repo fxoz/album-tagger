@@ -1,0 +1,23 @@
+{
+    "files.exclude": {
+        "**/.git": true,
+        "**/.svn": true,
+        "**/.hg": true,
+        "**/.DS_Store": true,
+        "**/Thumbs.db": true,
+        "**/flutter/ephemeral": true,
+        "**/Flutter/ephemeral": true,
+        "**/.symlinks": true,
+        "**/.plugin_symlinks": true,
+        ".venv": true,
+        ".vscode": true,
+        "__pycache__": true,
+        "src/__pycache__": true
+    },
+    "hide-files.files": [
+        ".venv",
+        ".vscode",
+        "__pycache__",
+        "src/__pycache__"
+    ]
+}
